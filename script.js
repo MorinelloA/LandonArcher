@@ -193,6 +193,11 @@ const items = [
         categories: ['Go']
     },
     {
+        label: 'Rainbow Swing',
+        image: 'rainbowswing.png',
+        categories: ['Sensory']
+    },
+    {
         label: 'Sandcastle',
         image: 'wetwillies.png',
         categories: ['Go']
