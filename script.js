@@ -89,7 +89,7 @@ const items = [
     },
     {
         label: 'Dairy Queen',
-        image: 'dq.png',
+        image: 'DQ.png',
         categories: ['Go']
     },
     {
